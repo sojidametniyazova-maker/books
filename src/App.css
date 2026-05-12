@@ -1,0 +1,14 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+button {
+    width: 144px;
+    height: 44px;
+    border-radius: 8px;
+    background-color: #227EDA;
+    border: none;
+    color: white;
+}

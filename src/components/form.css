@@ -1,0 +1,20 @@
+form {
+    width: 566px;
+    height: 548px;
+    border-radius: 10px;
+    border: 1px black solid;
+    background-color: #FFFFFF;
+}
+
+.inp1 {
+    width: 450px;
+    height: 80px;
+    border-radius: 5px;
+}
+
+.desc {
+    width: 450px;
+    height: 88px;
+    border-radius: 5px;
+    border: 1px #8C8989 solid;
+}
